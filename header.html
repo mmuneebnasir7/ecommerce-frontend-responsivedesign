@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Header</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Inter, sans-serif;
+            background-color: #F7FAFC;
+            width: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Inter, sans-serif;
+        }
+
+        /* Container for consistent spacing */
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /*header*/
+        .header-container {
+            max-width: 1440px;
+            height: auto;
+            min-height: 86px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            border: 1px solid #E0E0E0;
+            background: #FFFFFF;
+            padding: 20px;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 0 auto;
+        }
+
+        .header-container img[alt="Logo"] {
+            width: 150px;
+            height: 46px;
+            flex-shrink: 0;
+        }
+
+        .search-icons {
+            flex-grow: 1;
+            display: flex;
+            min-width: 300px;
+            max-width: 665px;
+            height: 40px;
+            flex-wrap: nowrap;
+        }
+
+        .search-icons input[placeholder="Search"] {
+            flex-grow: 1;
+            min-width: 150px;
+            height: 40px;
+            border: 1px solid #0D6EFD;
+            border-right: none;
+            border-radius: 8px 0 0 8px;
+            padding-left: 10px;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0px;
+        }
+
+        .search-icons input[placeholder="Search"]:focus {
+            outline: none;
+            border-color: #2196F3;
+            box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+        }
+
+        .search-icons .categories {
+            width: 145px;
+            height: 40px;
+            border-top: 1px solid #0D6EFD;
+            border-bottom: 1px solid #0D6EFD;
+            border-left: 1px solid #0D6EFD;
+            border-right: none;
+            font-weight: 300;
+            font-size: 15px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            padding: 4px;
+            color: #1C1C1C;
+        }
+
+        .search-icons .categories:focus {
+            outline: none;
+            border-color: #2196F3;
+            box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+        }
+
+        .search-icons input[type="button"] {
+            width: 100px;
+            height: 40px;
+            border: 1px solid #0D6EFD;
+            border-left: none;
+            border-radius: 0 8px 8px 0;
+            background-color: #0D6EFD;
+            color: white;
+            font-weight: 300;
+            font-size: 15px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            padding: 4px;
+            cursor: pointer;
+        }
+
+        .search-icons input[type="button"]:hover {
+            background-color: #166ec7;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .icons img {
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .icons img:hover {
+            transform: scale(0.95);
+        }
+
+        .icons img[src="/assets/Profile.png"] {
+            width: 37px;
+            height: 41px;
+        }
+
+        .icons img[src="/assets/Message.png"] {
+            width: 52px;
+            height: 40px;
+        }
+
+        .icons img[src="/assets/Orders.png"] {
+            width: 39px;
+            height: 40px;
+        }
+
+        .icons img[src="/assets/Cart.png"] {
+            width: 44px;
+            height: 41px;
+        }
+
+        /*Navigation bar*/
+        .secondheader {
+            width: 100%;
+            max-width: 1440px;
+            height: auto;
+            min-height: 56px;
+            display: flex;
+            align-items: center;
+            padding: 16px 20px;
+            color: #1C1C1C;
+            border: 1px solid #E0E0E0;
+            background: #FFFFFF;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+            margin: 0 auto;
+        }
+
+        .nav-bar {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            flex-grow: 1;
+        }
+
+        .nav-bar img[alt="img"] {
+            width: 24px;
+            height: 24px;
+        }
+
+        .nav-bar a,
+        .Help,
+        .Language,
+        .ShipTo {
+            font-family: Inter;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 22px;
+            letter-spacing: 0px;
+            color: #1C1C1C;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .Help,
+        .Language,
+        .ShipTo {
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .dropdown-container{
+            display:flex;
+            margin-left: 291px;
+            gap:32px;
+        }
+
+        /* Responsive adjustments */
+        @media (min-width: 1025px) and (max-width: 1440px) {
+
+            .header-container,
+            .secondheader {
+                padding: 15px 30px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+
+            .header-container,
+            .secondheader {
+                padding: 15px 20px;
+            }
+
+            .search-icons {
+                min-width: 250px;
+                max-width: 500px;
+            }
+
+            .nav-bar {
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .header-container img[alt="Logo"] {
+                margin: 0;
+            }
+
+            .search-icons {
+                width: 100%;
+                max-width: none;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .search-icons input[placeholder="Search"],
+            .search-icons .categories,
+            .search-icons input[type="button"] {
+                border-radius: 8px;
+                margin: 5px 0;
+                width: 100%;
+            }
+
+            .search-icons input[placeholder="Search"],
+            .search-icons input[type="button"] {
+                border: 1px solid #0D6EFD;
+            }
+
+            .search-icons .categories {
+                border: 1px solid #0D6EFD;
+            }
+
+            .icons {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .secondheader {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 10px;
+                gap: 10px;
+            }
+
+            .nav-bar {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .search-icons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .search-icons input[placeholder="Search"],
+            .search-icons .categories,
+            .search-icons input[type="button"] {
+                width: 100%;
+                border-radius: 8px;
+                margin: 2px 0;
+                border-left: 1px solid #0D6EFD;
+                border-right: 1px solid #0D6EFD;
+            }
+
+            .search-icons input[placeholder="Search"],
+            .search-icons .categories {
+                border-bottom: 1px solid #0D6EFD;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="header-container">
+        <img src="/assets/logo-colored.png" alt="Logo">
+
+        <div class="search-icons">
+            <input type="text" placeholder="Search">
+            <select class="categories">
+                <option value="">All category</option>
+                <option value="1">Fashion</option>
+                <option value="2">Electronics</option>
+            </select>
+            <input type="button" value="Search">
+        </div>
+
+        <div class="icons">
+            <img src="/assets/Profile.png" alt="User">
+            <img src="/assets/Message.png" alt="Message">
+            <img src="/assets/Orders.png" alt="orders">
+            <img src="/assets/Cart.png" alt="Cart" onclick="location.href='web-cart.html'">
+        </div>
+    </div>
+    <div class="secondheader">
+        <nav class="nav-bar">
+            <img src="/assets/menu.png" alt="img">
+            <a href="web-listview.html" id="cat">All category</a>
+            <a href="#" id="offer">Hot offers</a>
+            <a href="#" id="gift">Gift boxes</a>
+            <a href="#" id="project">Projects</a>
+            <a href="#" id="item">Menu item</a>
+            <select class="Help">
+                <option value="">Help</option>
+            </select>
+        </nav>
+        <div class="dropdown-container">
+            <select class="Language">
+                <option value="">English, USD</option>
+            </select>
+            <select class="ShipTo">
+                <option value="">Ship to 🇩🇪</option>
+                <option value="PK">Ship to 🇵🇰</option>
+            </select>
+        </div>
+    </div>
+</body>
+
+</html>

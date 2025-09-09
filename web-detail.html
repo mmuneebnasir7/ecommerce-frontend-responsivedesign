@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Header</title>
+    <link rel="stylesheet" href="/css/web-detail.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <!--header-->
+    <div id="header-container"></div>
+
+
+    <!--content-->
+
+    <!-- Breadcrumb -->
+    <div class="Breadcrumb">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> ›
+            <a href="#">Clothings</a> ›
+            <a href="#">Men's wear</a> ›
+            <span>Summer clothing</span>
+        </div>
+    </div>
+
+    <!-- Main Product Content Section -->
+    <div class="content-main">
+        <!-- Product Images -->
+        <div class="product-images">
+            <div class="main-image"><img src="/assets/Group 1004.png"></div>
+            <div class="gallery">
+                <div class="image active"><img src="/assets/image38.png"></div>
+                <div class="image"><img src="/assets/image35.png"></div>
+                <div class="image"><img src="/assets/image40.png"></div>
+                <div class="image"><img src="/assets/image36.png"></div>
+                <div class="image"><img src="/assets/image37.png"></div>
+                <div class="image"><img src="/assets/image39.png"></div>
+            </div>
+        </div>
+
+        <!-- Product Extra Information -->
+        <div class="product-details">
+            <div class="available">In stock</div>
+            <h1 class="product-title">Men's Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h1>
+
+            <div class="rating">
+                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img src="/assets/star.png"></span>
+                <span class="rating-text">9.3</span>
+                <span class="divider">.</span>
+                <span class="rating-text1"><img src="/assets/review.png"> 32 reviews</span>
+                <span class="divider">.</span>
+                <span class="rating-text1"><img src="/assets/shopping_basket.png"> 154 sold</span>
+            </div>
+
+            <!--Highlighted red colored prices-->
+            <div class="pricing">
+                <div class="price-tier">
+                    <div class="price highlight">$98.00</div>
+                    <div class="quantity">50-100 pcs</div>
+                </div>
+                <div class="vertical-line-divider"></div>
+                <div class="price-tier">
+                    <div class="price">$90.00</div>
+                    <div class="quantity">100-700 pcs</div>
+                </div>
+                <div class="vertical-line-divider"></div>
+                <div class="price-tier">
+                    <div class="price">$78.00</div>
+                    <div class="quantity">700+ pcs</div>
+                </div>
+            </div>
+
+            <!--Short Information-->
+            <div class="product-shortinfo">
+                <div class="spec-row">
+                    <div class="spec-label">Price:</div>
+                    <div class="spec-value">Negotiable</div>
+                </div>
+                <div class="hor-line"></div>
+                <div class="spec-row">
+                    <div class="spec-label">Type:</div>
+                    <div class="spec-value">Classic shoes</div>
+                </div>
+
+                <div class="spec-row">
+                    <div class="spec-label">Material:</div>
+                    <div class="spec-value">Plastic material</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-label">Design:</div>
+                    <div class="spec-value">Modern nice</div>
+                </div>
+                <div class="hor-line"></div>
+                <div class="spec-row customized">
+                    <div class="spec-label">Customization:</div>
+                    <div class="spec-value">Customized logo and<br>design custom packages</br></div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-label">Protection:</div>
+                    <div class="spec-value">Refund Policy</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-label">Warranty:</div>
+                    <div class="spec-value">2 years full warranty</div>
+                </div>
+                <div class="hor-line"></div>
+            </div>
+        </div>
+
+
+        <!--------------
+        ---------------
+        Right section
+        -------------
+        ------------->
+        <div class="right-section">
+            <!-------------
+        ---------------
+        ---Supplier---
+        --------------
+        -------------->
+            <div class="supplier-card">
+                <div class="supplier-header">
+                    <div class="supplier-avatar">R</div>
+                    <div class="supplier-info">
+                        Supplier
+                        <div class="supplier-name">Guanjoi Trading LLC</div>
+                    </div>
+                </div>
+                <div class="horizontal-line "></div>
+                <div class="supplier-details upper">
+                    <span class="supplier-detail"><img src="/assets/icon9.png"></span>
+                    Germany, Berlin
+                </div>
+                <div class="supplier-details">
+                    <span class="supplier-detail"><img src="/assets/verified_user.png"></span>
+                    Verified Seller
+                </div>
+                <div class="supplier-details">
+                    <span class="supplier-detail"><img src="/assets/language.png"></span>
+                    Worldwide shipping
+                </div>
+
+                <button class="btn-primary">Send Inquiry</button>
+                <button class="btn-secondary">Seller's profile</button>
+
+            </div>
+            <button class="btn-save"><img src="/assets/heart.png" alt="Save">
+                <span class="save-later">Save for later</span></button>
+        </div>
+    </div>
+
+
+    <!-----------------
+    Second Section for description and recommendation
+    ---------------------------
+    -------------------------->
+    <div class="section-two">
+
+        <!--------------
+    ---------------
+    Tabs Section---
+    ---------------
+    --------------->
+        <div class="description">
+            <div class="top-nav">
+                <button class="tab-button active" onclick="showTab('description')">Description</button>
+                <button class="tab-button" onclick="showTab('reviews')">Reviews</button>
+                <button class="tab-button" onclick="showTab('shipping')">Shipping</button>
+                <button class="tab-button" onclick="showTab('seller')">About seller</button>
+            </div>
+
+            <div class="description-detail" id="description">
+                <div class="description-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                        voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet,
+                        consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam,<br>
+                        Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                        irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </p>
+                </div>
+
+                <!--table of specifications-->
+
+                <table class="spec-table">
+                    <tr class="component">
+                        <td class="spec">Model</td>
+                        <td class="value">#8788867</td>
+                    </tr>
+                    <tr class="component">
+                        <td class="spec">Style</td>
+                        <td class="value">Classic style</td>
+                    </tr>
+                    <tr class="component">
+                        <td class="spec">Certificate</td>
+                        <td class="value">ISO-99892121Z</td>
+                    </tr>
+                    <tr class="component">
+                        <td class="spec">Size</td>
+                        <td class="value">34mm x 450mm x 19mm</td>
+                    </tr>
+                    <tr class="component">
+                        <td class="spec">Memory</td>
+                        <td class="value">36GB RAM</td>
+                    </tr>
+                </table>
+
+                <!--last portion-->
+                <ul class="feature-list">
+                    <li>Some great feature name here</li>
+                    <li>Lorem ipsum dolor sit amet, consectetur</li>
+                    <li>Duis aute irure dolor in reprehenderit</li>
+                    <li>Some great feature name here</li>
+                </ul>
+            </div>
+        </div>
+
+        <!--Recommendetion portion (right portion)-->
+        <div class="recommendations">
+            <h3>You may like</h3>
+            <div class="recommendation-item">
+                <div class="recommendation-image"><img src="/assets/r1.png"></div>
+                <div class="recommendation-info">
+                    <div class="recommendation-name">Men Blazers Sets Elegant Formal</div>
+                    <div class="recommendation-price">$7.00 - $99.50</div>
+                </div>
+            </div>
+            <div class="recommendation-item">
+                <div class="recommendation-image"><img src="/assets/r2.png"></div>
+                <div class="recommendation-info">
+                    <div class="recommendation-name">Men Shirt Sleeve Polo Contrast</div>
+                    <div class="recommendation-price">$7.00 - $99.50</div>
+                </div>
+            </div>
+            <div class="recommendation-item">
+                <div class="recommendation-image"><img src="/assets/r3.png"></div>
+                <div class="recommendation-info">
+                    <div class="recommendation-name">Apple Watch Series Space Gray</div>
+                    <div class="recommendation-price">$7.00 - $99.50</div>
+                </div>
+            </div>
+            <div class="recommendation-item">
+                <div class="recommendation-image"><img src="/assets/r4.png"></div>
+                <div class="recommendation-info">
+                    <div class="recommendation-name">Basketball Crew Socks Long Stuff</div>
+                    <div class="recommendation-price">$7.00 - $99.50</div>
+                </div>
+            </div>
+            <div class="recommendation-item">
+                <div class="recommendation-image"><img src="/assets/r5.png"></div>
+                <div class="recommendation-info">
+                    <div class="recommendation-name">New Summer Men's castrol T-Shirts</div>
+                    <div class="recommendation-price">$7.00 - $99.50</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!---------------------
+    ----------------------
+    Related Products 3rd section
+    -----------------------
+    ------------------------>
+    <div class="related-section">
+        <h2 class="section-title">Related products</h2>
+        <div class="related-grid">
+            <div class="related-item">
+                <div class="related-image"><img src="/assets/p1.png"></div>
+                <div class="related-name">Xiaomi Redmi 8 Original</div>
+                <div class="related-price">$32.00-$40.00</div>
+            </div>
+            <div class="related-item">
+                <div class="related-image"><img src="/assets/p2.png"></div>
+                <div class="related-name">Xiaomi Redmi 8 Original</div>
+                <div class="related-price">$32.00-$40.00</div>
+            </div>
+            <div class="related-item">
+                <div class="related-image"><img src="/assets/p3.png"></div>
+                <div class="related-name">Xiaomi Redmi 8 Original</div>
+                <div class="related-price">$32.00-$40.00</div>
+            </div>
+            <div class="related-item">
+                <div class="related-image"><img src="/assets/p4.png"></div>
+                <div class="related-name">Xiaomi Redmi 8 Original</div>
+                <div class="related-price">$32.00-$40.00</div>
+            </div>
+            <div class="related-item">
+                <div class="related-image"><img src="/assets/p5.png"></div>
+                <div class="related-name">Xiaomi Redmi 8 Original</div>
+                <div class="related-price">$32.00-$40.00</div>
+            </div>
+            <div class="related-item">
+                <div class="related-image"><img src="/assets/p7.png"></div>
+                <div class="related-name">Xiaomi Redmi 8 Original</div>
+                <div class="related-price">$32.00-$40.00</div>
+            </div>
+        </div>
+    </div>
+
+    <!-----------------
+    -----------------
+    ----Promo Banner---
+    --------------------
+    -------------------->
+    <div class="promo-banner">
+        <div class="promo-content">
+            <h3>Super discount on more than 100 USD</h3>
+            <p>Have you ever finally just write dummy info</p>
+        </div>
+        <div class="promo-right">
+            <button class="promo-button">Shop now</button>
+        </div>
+    </div>
+
+
+    <!--Footer-->
+    <div id="footer"></div>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Footer</title>
+    <style>
+        .footer {
+            height: 324px;
+            background: #FFFFFF;
+            padding-top: 40px;
+        }
+
+        .footer-block {
+            max-width: 1440px;
+            height: 157px;
+            display: flex;
+            flex-direction: row;
+            margin-left: 74px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            width: 276px;
+            height: 157px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 5.21px;
+            width: 140px;
+            height: 46px;
+        }
+
+        .brand-logo img {
+            width: 38.26px;
+            height: 40.17px;
+            margin-top: 1.91px;
+            margin-left: 0.96px;
+        }
+
+        .brand-logo h1 {
+            color: #8CB7F5;
+        }
+
+        .footer-brand p {
+            width: 276px;
+            height: 48px;
+            margin-top: 15px;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: -0.2px;
+            color: #505050;
+        }
+
+        .social-links {
+            margin-top: 15px;
+            display: flex;
+            width: 200px;
+            height: 32px;
+            gap: 10px;
+        }
+
+        .social-links img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .footer-section {
+            margin-left: 63px;
+            width: 81px;
+
+        }
+
+        .footer-section h4 {
+            margin-bottom: 10px;
+            font-family: Inter;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 22px;
+            letter-spacing: 0px;
+            color: #1C1C1C;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            row-gap: 5px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            max-width: 108px;
+            height: 24px;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 16px;
+            letter-spacing: -0.2px;
+            color: #8B96A5;
+        }
+
+        .footer-links li:hover {
+            background-color: transparent;
+        }
+
+        .footer-links a {
+            height: 24px;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 16px;
+            letter-spacing: -0.2px;
+            color: #8B96A5;
+            text-decoration: none;
+            
+        }
+
+        .footer-links a:hover {
+            color: #2196F3;
+        }
+
+        .information {
+            margin-left: 74px;
+            width: 108px;
+        }
+
+        .forusers {
+            margin-left: 50px;
+            width: 78px;
+        }
+
+        .getapp {
+            margin-left: 87px;
+            width: 124px;
+            display: block;
+        }
+
+        .app-buttons {
+            display: flex;
+            flex-direction: column;
+            row-gap: 8px;
+            margin-top: 15px;
+        }
+
+        .app-buttons button {
+            padding: 0;
+            margin: 0;
+            width: 124px;
+            height: 42px;
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+
+        .app-buttons img {
+            margin: 0;
+            width: 124px;
+            height: 42px;
+        }
+
+        .app-buttons img:hover {
+            transform: scale(0.95);
+        }
+
+        .bottom-footer {
+            width: 1440px;
+            height: 68px;
+            background: #EFF2F4;
+            border-top: 1px solid #DEE2E7;
+            display: flex;
+            flex-direction: row;
+            margin-top: 59px;
+        }
+
+        .copyright {
+            width: 320px;
+            height: 24px;
+            margin-top: 23px;
+            margin-left: 73px;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: -0.2px;
+            color: #606060;
+        }
+
+        .language-selector {
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            width: 107px;
+            height: 24px;
+            margin-top: 23px;
+            margin-left: 749px;
+        }
+
+        .flag {
+            width: 20px;
+            height: 14px;
+            background: linear-gradient(to bottom, #B22234 7.69%, #FFFFFF 7.69%, #FFFFFF 15.38%, #B22234 15.38%, #B22234 23.08%, #FFFFFF 23.08%, #FFFFFF 30.77%, #B22234 30.77%, #B22234 38.46%, #FFFFFF 38.46%, #FFFFFF 46.15%, #B22234 46.15%, #B22234 53.85%, #FFFFFF 53.85%, #FFFFFF 61.54%, #B22234 61.54%, #B22234 69.23%, #FFFFFF 69.23%, #FFFFFF 76.92%, #B22234 76.92%, #B22234 84.62%, #FFFFFF 84.62%, #FFFFFF 92.31%, #B22234 92.31%);
+            border-radius: 2px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .flag::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 40%;
+            height: 46.15%;
+            background: #3C3B6E;
+        }
+
+        .language-text {
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: -0.2px;
+            color: #606060;
+        }
+
+        .dropdown-arrow {
+            width: 0;
+            height: 0;
+            border-left: 4px solid transparent;
+            border-right: 4px solid transparent;
+            border-top: 4px solid #9CA3AF;
+            transition: transform 0.3s ease;
+        }
+
+        .language-selector:hover .dropdown-arrow {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="footer">
+        <div class="footer-block">
+            <!--left block-->
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <img src="/assets/logo-symbol.png" alt="Brand Logo">
+                    <h1>Brand</h1>
+                </div>
+                <p>Best information about the company goes here but now lorem ipsum is</p>
+                <div class="social-links">
+                    <img src="/assets/Fill 183.png" alt="Facebook">
+                    <img src="/assets/twitter3.png" alt="Twitter">
+                    <img src="/assets/linkedin3.png" alt="LinkedIn">
+                    <img src="/assets/instagram3.png" alt="Instagram">
+                    <img src="/assets/youtube3.png" alt="YouTube">
+                </div>
+            </div>
+
+            <!--second block from left-->
+            <div class="footer-section">
+                <h4>About</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Partnership</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section information">
+                <h4>Information</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section forusers">
+                <h4>For users</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section getapp">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <button><img src="/assets/market-button0.png" alt="App Store"></button>
+                    <button><img src="/assets/market-button.png" alt="Google Play"></button>
+                </div>
+            </div>
+        </div>
+
+        <!--last footer-->
+        <div class="bottom-footer">
+            <div class="copyright">
+                © 2023 Ecommerce.
+            </div>
+
+            <div class="language-selector">
+                <div class="flag"></div>
+                <span class="language-text">English</span>
+                <div class="dropdown-arrow"></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

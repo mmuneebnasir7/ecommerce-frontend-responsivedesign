@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand - Mobile Accessory</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/web-listview.css" link>
+
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+
+    <!-- Breadcrumb -->
+    <div class="Breadcrumb">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> >
+            <a href="web-detail.css">Clothing</a> >
+            <a href="web-detail.css">Men's wear</a> >
+            <a href="web-detail.css">Summer clothing</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <!-- Category Filter -->
+            <div class="filter-section category">
+                <div class="filter-header">
+                    <h1>Category</h1>
+                    <!--js code call here on id="expand-less to hide"-->
+                    <img src="/assets/expand_less1.png" class="expand-less">
+                </div>
+                <nav class="filter-block">
+                    <a href="#" class="filter-content">Mobile accessory</a>
+                    <a href="#" class="filter-content">Electronics</a>
+                    <a href="#" class="filter-content">Smartphones</a>
+                    <a href="#" class="filter-content">Modern tech</a>
+                    <a href="#" class="see-all">See all</a>
+                </nav>
+            </div>
+
+
+
+            <!-- Brand Filter -->
+            <div class="filter-section">
+                <div class="filter-header">
+                    <h1>Brands</h1>
+                    <!--js code call here on id="expand-less to hide"-->
+                    <img src="/assets/expand_less1.png" class="expand-less">
+                </div>
+                <div class="filter-block">
+                    <div class="filter-content">
+                        <input type="checkbox" id="samsung" data-filter-type="brand" data-filter-value="samsung">
+                        <label for="samsung">Samsung</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="apple" data-filter-type="brand" data-filter-value="apple">
+                        <label for="apple">Apple</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="huawei" data-filter-type="brand" data-filter-value="huawei">
+                        <label for="huawei">Huawei</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="pocco" data-filter-type="brand" data-filter-value="pocco">
+                        <label for="pocco">Pocco</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="lenovo" data-filter-type="brand" data-filter-value="lenovo">
+                        <label for="lenovo">Lenovo</label>
+                    </div>
+                    <a href="#" class="see-all">See all</a>
+                </div>
+            </div>
+
+
+            <!-- Features Filter -->
+            <div class="filter-section">
+                <div class="filter-header">
+                    <h1>Features</h1>
+                    <!--js code call here on id="expand-less to hide"-->
+                    <img src="/assets/expand_less1.png" class="expand-less">
+                </div>
+                <div class="filter-block">
+                    <div class="filter-content">
+                        <input type="checkbox" id="metallic">
+                        <label for="metallic">Metallic</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="plastic">
+                        <label for="plastic">Plastic cover</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="8gb">
+                        <label for="8gb">8GB Ram</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="super">
+                        <label for="super">Super power</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="checkbox" id="memory">
+                        <label for="memory">Large Memory</label>
+                    </div>
+                    <a href="#" class="see-all">See all</a>
+                </div>
+            </div>
+
+
+
+            <!-- Price Range -->
+            <div class="filter-section price-section">
+                <div class="filter-header">
+                    <h1>Price Range</h1>
+                    <!--js code call here on id="expand-less to hide"-->
+                    <img src="/assets/expand_less1.png" class="expand-less">
+                </div>
+                <div class="filter-block price-block">
+                    <div class="range"><img src="/assets/Range.png"></div>
+                    <div class="price-range">
+                        <div class="price-min"><label for="price-min">Min</label><input type="text" id="price-min"
+                                placeholder="0"></div>
+                        <div class="price-max"></div><label for="price-max">Max<input type="text" id="price-max"
+                                placeholder="99999"></label>
+
+                    </div>
+                    <button class="apply-btn">Apply</button>
+                </div>
+            </div>
+
+
+            <!-- Condition Filter -->
+            <div class="filter-section">
+                <div class="filter-header">
+                    <h1>Condition</h1>
+                    <!--js code call here on id="expand-less to hide"-->
+                    <img src="/assets/expand_less1.png" class="expand-less">
+                </div>
+                <div class="filter-block condition-block">
+                    <div class="filter-content">
+                        <input type="radio" name="condition" id="any" checked>
+                        <label for="any">Any</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="radio" name="condition" id="refurbished">
+                        <label for="refurbished">Refurbished</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="radio" name="condition" id="brand-new">
+                        <label for="brand-new">Brand new</label>
+                    </div>
+                    <div class="filter-content">
+                        <input type="radio" name="condition" id="old">
+                        <label for="old">Old items</label>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Ratings Filter -->
+            <div class="filter-section">
+                <div class="filter-header">
+                    <h1>Rating</h1>
+                    <!--js code call here on id="expand-less to hide"-->
+                    <img src="/assets/expand_less1.png" class="expand-less">
+                </div>
+                <div class="filter-block rating-block">
+                    <div class="filter-content rating-block">
+                        <input type="checkbox" id="5star" value="5 Stars">
+                        <label for="5star"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                src="/assets/twinkle.png"></label>
+                    </div>
+                    <div class="filter-content rating-block">
+                        <input type="checkbox" id="4star" value="4 Stars">
+                        <label for="4star"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                src="/assets/star.png"></label>
+                    </div>
+                    <div class="filter-content rating-block">
+                        <input type="checkbox" id="3star" value="3 Stars">
+                        <label for="3star"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                src="/assets/twinkle.png"><img src="/assets/star.png"><img src="/assets/star.png"></label>
+                    </div>
+                    <div class="filter-content rating-block">
+                        <input type="checkbox" id="2star" value="2 Stars">
+                        <label for="2star"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                src="/assets/star.png"><img src="/assets/star.png"><img src="/assets/star.png"></label>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- 
+        ------
+        ------
+        -----
+        Product Area 
+        --------
+        ----------->
+        <main class="product-area">
+
+
+            <!-- Product Header -->
+            <div class="product-header">
+                <div class="product-info">
+                    <div class="results-count">12,911 items in <b>Mobile accessory</b>
+                    </div>
+                    <div class="filter-tags1">
+                        <label for="filter-input" class="filter-tag1">Verified only<input type="checkbox"
+                                id="filter-input" checked></label>
+                        <select class="filter-tag2">
+                            <option value="">Featured</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="view-options">
+                    <button class="view-btn" id="gridBtn" data-view="grid">▦</button>
+                    <button class="view-btn active" id="listBtn" data-view="list" checked>☰</button>
+                </div>
+            </div>
+
+            <div class="filters">
+                <div class="filter-tags"><!--filters will be automatically added here-->
+                </div>
+                <button>Clear All Filter</button>
+            </div>
+
+            <div class="product-list-container">
+                <!-- Product List-view -->
+                <div class="list-view">
+
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+
+                        <div class="product-image">
+                            <img src="/assets/mobile1.png" alt="Canon Camera">
+                        </div>
+
+                        <div class="product-details">
+                            <h3 class="product-title">Canon Camera EOS 2000, Black 10x zoom</h3>
+                            <div class="product-price">
+                                $998.00
+                                <span class="old-price">$1128.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                                <span class="divider">.</span>
+                                <span class="rating-text1">154 orders</span>
+                                <span class="divider">.</span>
+                                <span class="shipping-info">Free Shipping</span>
+                            </div>
+                            <p class="product-description">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                tempor incididunt ut labore et dolore magna aliqua
+                            </p>
+                            <a href="#" class="view-details">View details</a>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile3.png" alt="GoPro Camera">
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"></span>
+                                <span class="rating-text">7.5</span>
+                                <span class="divider">.</span>
+                                <span class="rating-text1">154 orders</span>
+                                <span class="divider">.</span>
+                                <span class="shipping-info">Free Shipping</span>
+                            </div>
+                            <p class="product-description">
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                commodo consequat. Duis aute irure dolor in reprehenderit
+                            </p>
+                            <a href="#" class="view-details">View details</a>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile2.png">
+                        </div>
+                        <div class=" product-details">
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"></span>
+                                <span class="rating-text">7.5</span>
+                                <span class="rating-text1">154 orders</span>
+
+                                <span class="shipping-info">Free Shipping</span>
+                            </div>
+                            <p class="product-description">
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                commodo consequat. Duis aute irure dolor in reprehenderit
+                            </p>
+                            <a href="#" class="view-details">View details</a>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/image4.png">
+                        </div>
+                        <div class=" product-details">
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"></span>
+                                <span class="rating-text">7.5</span>
+                                <span class="rating-text1">154 orders</span>
+
+                                <span class="shipping-info">Free Shipping</span>
+                            </div>
+                            <p class="product-description">
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                commodo consequat. Duis aute irure dolor in reprehenderit
+                            </p>
+                            <a href="#" class="view-details">View details</a>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile5.png">
+                        </div>
+                        <div class=" product-details">
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"></span>
+                                <span class="rating-text">7.5</span>
+                                <span class="rating-text1">154 orders</span>
+
+                                <span class="shipping-info">Free Shipping</span>
+                            </div>
+                            <p class="product-description">
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                commodo consequat. Duis aute irure dolor in reprehenderit
+                            </p>
+                            <a href="#" class="view-details">View details</a>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile6.png">
+                        </div>
+                        <div class=" product-details">
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"></span>
+                                <span class="rating-text">7.5</span>
+                                <span class="rating-text1">154 orders</span>
+
+                                <span class="shipping-info">Free Shipping</span>
+                            </div>
+                            <p class="product-description">
+                                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                commodo consequat. Duis aute irure dolor in reprehenderit
+                            </p>
+                            <a href="#" class="view-details">View details</a>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+                </div>
+
+
+                <!----------------------
+                --------GRID VIEW-------
+                ----------------------->
+                <div class="grid-view" style="display:none;">
+
+                    <!--Product 1-->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+
+                        <div class="product-image">
+                            <img src="/assets/mobile1.png" alt="Canon Camera">
+                            <div class="grid-view-divider"></div>
+                        </div>
+
+
+                        <div class="product-details">
+                            <div class="product-price">
+                                $998.00
+                                <span class="old-price">$1128.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                            </div>
+                            <h3 class="product-title">Canon Camera EOS 2000, Black 10x zoom</h3>
+
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+
+                            <img src="/assets/mobile3.png" alt="GoPro Camera">
+                            <div class="grid-view-divider"></div>
+                        </div>
+
+
+                        <div class="product-details">
+                            <div class="product-price">$998.00
+                                <span class="old-price">$1128.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                            </div>
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile2.png">
+                            <div class="grid-view-divider"></div>
+                        </div>
+                        <div class=" product-details">
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                            </div>
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/image4.png">
+                            <div class="grid-view-divider"></div>
+                        </div>
+                        <div class=" product-details">
+                            <div class="product-price">$998.00
+                                <span class="old-price">$1128.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                            </div>
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile5.png">
+                            <div class="grid-view-divider"></div>
+                        </div>
+                        <div class=" product-details">
+                            <div class="product-price">$998.00
+                                <span class="old-price">$1128.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                            </div>
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card" onclick="location.href='web-detail.html'">
+                        <div class="product-image">
+                            <img src="/assets/mobile6.png">
+                            <div class="grid-view-divider"></div>
+                        </div>
+                        <div class=" product-details">
+                            <div class="product-price">$998.00</div>
+                            <div class="product-rating">
+                                <span class="stars"><img src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/twinkle.png"><img src="/assets/twinkle.png"><img
+                                        src="/assets/star.png"></span>
+                                <span class="rating-text">7.5</span>
+                            </div>
+                            <h3 class="product-title">GoPro HERO6 4K Action Camera - Black</h3>
+                        </div>
+                        <button class="wishlist-btn"><img src="/assets/favorite_border.png"></button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+    </div>
+    <section class="end-bar">
+
+        <select class="show-slide">
+            <option value="">Show 10</option>
+            <option value="25">Show 25</option>
+            <option value="50">Show 50</option>
+            <option value="100">Show 100</option>
+        </select>
+
+        <div class="controls">
+            <button id="prevBtn" class="g">&lt;</button>
+            <div class="border"></div>
+            <button id="page-btn1 " class="g active">1</button>
+            <div class="border"></div>
+            <button id="page-btn2">2</button>
+            <div class="border"></div>
+            <button id="page-btn3">3</button>
+            <div class="border"></div>
+            <button id="nextBtn">&gt;</button>
+        </div>
+    </section>
+
+
+
+
+
+    <!--Foooterrr's above-->
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <h2 class="newsletter-title">Subscribe on our newsletter</h2>
+            <p class="newsletter-subtitle">Get daily news on upcoming offers from many suppliers all over the world</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Email" required>
+                <input type="button" value="Subscribe"></button>
+            </form>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <div id="footer"></div>
+
+    <!--JSS-->
+    <script src="/script.js"></script>
+</body>
+
+</html>
